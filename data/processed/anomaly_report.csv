@@ -1,0 +1,31 @@
+ProviderName,ServiceName,BilledCost,ChargePeriodStart,Positive_Records,P95_Threshold
+AWS,Amazon Elastic Compute Cloud,2.0,2024-09-19 03:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,1.624,2024-09-12 06:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,1.624,2024-09-30 02:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,1.624,2024-09-27 20:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,1.624,2024-09-25 02:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,1.624,2024-09-22 22:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,1.14,2024-09-24 07:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,1.110635736,2024-09-14 01:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,0.78280038,2024-09-30 23:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,0.52643356,2024-09-25 22:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,0.492162944,2024-09-20 21:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,0.480884264,2024-09-21 06:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,0.444,2024-09-13 12:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,0.404,2024-09-13 14:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,0.34,2024-09-26 05:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,0.34,2024-09-26 21:30:00+05:30,326,0.30288
+AWS,Amazon Elastic Compute Cloud,0.34,2024-09-19 22:30:00+05:30,326,0.30288
+AWS,AmazonCloudWatch,0.1685540034,2024-09-26 18:30:00+05:30,62,0.008014
+AWS,Elastic Load Balancing,0.0499535782,2024-09-08 18:30:00+05:30,49,0.025
+AWS,Elastic Load Balancing,0.03,2024-09-22 09:30:00+05:30,49,0.025
+AWS,AmazonCloudWatch,0.01444,2024-09-25 10:30:00+05:30,62,0.008014
+AWS,AmazonCloudWatch,0.01216,2024-09-12 21:30:00+05:30,62,0.008014
+AWS,Amazon Elastic Container Service,0.01012,2024-09-28 15:30:00+05:30,26,0.00322
+AWS,Amazon Virtual Private Cloud,0.01,2024-09-23 16:30:00+05:30,48,0.005
+AWS,AmazonCloudWatch,0.00826,2024-09-05 02:30:00+05:30,62,0.008014
+AWS,Amazon Elastic Container Service,0.00356,2024-09-13 14:30:00+05:30,26,0.00322
+AWS,Amazon Simple Storage Service,0.0007014798,2024-09-06 13:30:00+05:30,31,0.000425
+AWS,Amazon Simple Storage Service,0.0006269661,2024-09-05 05:30:00+05:30,31,0.000425
+Microsoft,Storage Accounts,0.0006250475,2024-09-12 05:30:00+05:30,30,5.3e-05
+Microsoft,Storage Accounts,5.915e-05,2024-09-11 05:30:00+05:30,30,5.3e-05
