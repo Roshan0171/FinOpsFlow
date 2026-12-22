@@ -1,0 +1,32 @@
+Tag_Key,Record_Count,Coverage_Percentage
+application,660,66.0
+environment,660,66.0
+business_unit,660,66.0
+CostAllocationTest,45,4.5
+env,42,4.2
+org,42,4.2
+CostCenter,36,3.6
+Project,31,3.1
+ org,23,2.3
+ComputeType,9,0.9
+Cost department,4,0.4
+cm-resource-parent,4,0.4
+test,2,0.2
+hidden-managedby,2,0.2
+ms:Department,1,0.1
+ftk-tool,1,0.1
+ftk-version,1,0.1
+ccm,1,0.1
+aks-managed-poolName,1,0.1
+aks-managed-cluster-rg,1,0.1
+aks-managed-ssh-access,1,0.1
+aks-managed-operationID,1,0.1
+aks-managed-cluster-name,1,0.1
+aks-managed-orchestrator,1,0.1
+aks-managed-creationSource,1,0.1
+aks-managed-createOperationID,1,0.1
+aks-managed-resourceNameSuffix,1,0.1
+aks-managed-kubeletIdentityClientID,1,0.1
+aks-managed-consolidated-additional-properties,1,0.1
+ClancyTag,1,0.1
+FOCUS-Test,1,0.1

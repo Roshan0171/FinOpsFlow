@@ -41,3 +41,13 @@ The data engineering and foundational analytics modules are implemented. The nex
 ## 6. Project Objective
 
 To build a practical cloud cost intelligence platform that transforms billing data into meaningful insights for cloud expenditure monitoring and optimisation.
+
+## Tag Governance and Normalization
+
+- Developed tag-based cost allocation across application, environment, and business unit.
+- Implemented tag governance classification for fully tagged, untagged, and partially tagged records.
+- Identified 31 distinct original tag keys.
+- Detected one whitespace inconsistency: ` org` instead of `org`.
+- Found 23 affected billing records.
+- Generated a tag normalization report without modifying original billing data.
+- Validated cost reconciliation across all three allocation dimensions.

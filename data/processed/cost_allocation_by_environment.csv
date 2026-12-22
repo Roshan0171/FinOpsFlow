@@ -1,0 +1,4 @@
+environment,Record_Count,Total_Billed_Cost,Average_Billed_Cost
+Unallocated,340,0.274164,0.000806
+dev,426,18.203241,0.042731
+prod,234,2.042821,0.00873
